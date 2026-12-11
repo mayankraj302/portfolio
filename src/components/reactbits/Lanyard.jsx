@@ -2583,3 +2583,4 @@ if (canvas.parentNode) canvas.parentNode.removeChild(canvas);
 return <div ref={containerRef} className={`lanyard ${className}`.trim()} style={style} />;
 
 };
+export default Lanyard;
