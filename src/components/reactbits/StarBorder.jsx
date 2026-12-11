@@ -1149,3 +1149,4 @@ style={{
 );
 
 };
+export default StarBorder;
