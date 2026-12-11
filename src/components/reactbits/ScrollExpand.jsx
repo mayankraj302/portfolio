@@ -475,3 +475,4 @@ style={style}
 
 };
 
+export default ScrollExpand;
