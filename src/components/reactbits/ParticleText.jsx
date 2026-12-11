@@ -1591,3 +1591,4 @@ return (
 );
 
 };
+export default ParticleText;
