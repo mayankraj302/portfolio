@@ -1785,3 +1785,4 @@ onClick={handleAction}
 );
 
 };
+export default InfiniteMenu;
