@@ -1921,3 +1921,4 @@ aria-label={`${item.title || item.alt || `Image ${index + 1}`}, ${index + 1} of 
 );
 
 };
+export default CircularCarousel;
