@@ -359,3 +359,4 @@ style={{
 );
 
 };
+export default BorderGlow;
