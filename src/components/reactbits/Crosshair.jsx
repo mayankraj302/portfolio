@@ -877,3 +877,4 @@ mixBlendMode: blendMode,
 );
 
 };
+export default Crosshair;
