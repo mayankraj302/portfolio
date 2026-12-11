@@ -557,4 +557,5 @@ rel="noopener noreferrer"
 );
 
 };
+export default ChromaGrid;
 
