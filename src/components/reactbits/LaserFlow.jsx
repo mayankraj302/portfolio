@@ -1820,3 +1820,4 @@ return (
 
 };
 
+export default LaserFlow;
