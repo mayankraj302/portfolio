@@ -1713,3 +1713,4 @@ face(item)
 );
 
 };
+export default PillNav;
